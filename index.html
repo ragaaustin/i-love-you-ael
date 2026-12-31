@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Heart Puzzle</title>
-<meta name="claude:search" content="Heart Puzzle is a romantic jigsaw mini-game. Drag the scattered pieces into the grid to rebuild a heart, then pull the ribbon on a 3D heart-shaped gift box to reveal a flower bouquet and a love message. Made as a gift by @Gaanggers.">
+<title>Happy New Year Sayang</title>
+<meta name="claude:search" content="Heart Puzzle is a romantic jigsaw mini-game. Drag the scattered pieces into the grid to rebuild a heart, then pull the ribbon on a 3D heart-shaped gift box to reveal a flower bouquet and a love message. Made by wyllne.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@500;700&family=Caveat:wght@500;700&display=swap">
 <style>
@@ -56,7 +56,7 @@ button:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-vi
 .card{background:var(--card);border-radius:26px;padding:24px 22px;max-width:380px;width:100%;text-align:center;box-shadow:0 10px 0 var(--shadow);animation:pop .4s cubic-bezier(.2,1.5,.4,1)}
 .card h2{font-size:30px}
 .gelar{display:inline-block;margin:10px 0;padding:3px 14px;border-radius:999px;background:var(--rose);color:#fff;font-weight:700}
-.msg{white-space:pre-line;margin:10px 0 16px}
+.msg{white-space:pre-line;margin:10px 0 16px;max-height:50vh;overflow-y:auto}
 .petal{position:fixed;top:-30px;z-index:30;pointer-events:none;animation:fall linear forwards}
 @keyframes fall{to{transform:translateY(110vh) rotate(540deg)}}
 @keyframes pop{from{transform:scale(.6);opacity:0}}
@@ -246,7 +246,7 @@ function win(){
   busy=true;clearInterval(timer);st.classList.add('won');petals();
   setTimeout(function(){if(window.THREE)openGift();else plainEnd()},1100);
 }
-var GIFTMSG='Hey my lovely (nama bf/gf).\n\nI know this is just a little puzzle, but I wanted to give you something that took real effort, because you deserve effort.\n\nYou make ordinary days feel softer. You listen when I ramble, you laugh at my bad jokes, and somehow the hard days get easier just because you are there.\n\nI am not great at saying this out loud, so here it is on a screen: I am so grateful for you, and I love you.\n\nEvery piece fell into place, just like us. \ud83d\udc97';
+var GIFTMSG="to ael,\n\ni know things aren’t the same between us anymore, and maybe this little letter won’t change anything, but there are still so many things my heart wishes it could tell you.\n\ni miss you. i miss having you around, telling you about my day, sharing the smallest things with you, and knowing that somewhere in this world, i had you to come home to.\n\ni know we weren’t perfect. i know there were moments when i could’ve loved you better, understood you better, and handled things differently. if i could go back, there are so many things i’d do differently. i’m sorry for the times i made you feel anything less than loved.\n\nbut even after everything, my feelings haven’t simply disappeared. i still find myself wishing we could try again, not to pretend that nothing happened, but to make things right this time. i want to understand you better, grow with you, and give us the kind of love we both deserve.\n\ni don’t know what the future holds for us, and i don’t want to force you into something your heart no longer wants. but if there’s still a little room for me in your heart, i’d be grateful for another chance.\n\ni still choose you. not because i think we’ll never have problems again, but because i still believe that what we had is worth fighting for.\n\nmaybe this is just me holding onto a little hope, but i hope that someday, somehow, our paths find their way back to each other.\n\nuntil then, please take care of yourself. you will always be someone i genuinely wish happiness for.\n\nfrom wylleine";
 function plainEnd(){
   $('mcard').innerHTML='<h2 class="t">Heart complete! \ud83d\udc96</h2><p class="msg"></p><div class="acts" style="margin-top:0"><button class="b g" id="mn">Play again</button></div>';
   $('mcard').querySelector('.msg').textContent=GIFTMSG;
@@ -259,7 +259,7 @@ function openGift(){
   ['gmsg','ghint','pull'].forEach(function(i){$(i).classList.add('hidden')});
   if(!GF)GF=initGift();
   GF.reset();cancelAnimationFrame(graf);
-  [].forEach.call(document.querySelectorAll('.credit'),function(e){e.textContent='With love @Gaanggers'});
+  [].forEach.call(document.querySelectorAll('.credit'),function(e){e.textContent='made by wyllne'});
   (function loop(){graf=requestAnimationFrame(loop);GF.frame()})();
 }
 function closeGift(){cancelAnimationFrame(graf);$('gift').classList.add('hidden');start(0)}
@@ -444,7 +444,7 @@ $('peek').onclick=function(){
 };
 $('shuf').onclick=restart;
 arts.push(art(0));
-[].forEach.call(document.querySelectorAll('.credit'),function(e){e.textContent='Made for you'});
+[].forEach.call(document.querySelectorAll('.credit'),function(e){e.textContent='made by wyllne'});
 start(0);
 </script>
 </body>
