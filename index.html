@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Happy New Year Sayang</title>
-<meta name="claude:search" content="Heart Puzzle is a romantic jigsaw mini-game. Drag the scattered pieces into the grid to rebuild a heart, then pull the ribbon on a 3D heart-shaped gift box to reveal a flower bouquet and a love message. Made by wyllne.">
+<meta name="claude:search" content="Heart Puzzle is a romantic jigsaw mini-game. Drag the scattered pieces into the grid to rebuild a heart, then pull the ribbon on a 3D heart-shaped gift box to reveal a flower bouquet and a love message. Made by wylleine.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@500;700&family=Caveat:wght@500;700&display=swap">
 <style>
@@ -259,7 +259,7 @@ function openGift(){
   ['gmsg','ghint','pull'].forEach(function(i){$(i).classList.add('hidden')});
   if(!GF)GF=initGift();
   GF.reset();cancelAnimationFrame(graf);
-  [].forEach.call(document.querySelectorAll('.credit'),function(e){e.textContent='made by wyllne'});
+  [].forEach.call(document.querySelectorAll('.credit'),function(e){e.textContent='made by wylleine'});
   (function loop(){graf=requestAnimationFrame(loop);GF.frame()})();
 }
 function closeGift(){cancelAnimationFrame(graf);$('gift').classList.add('hidden');start(0)}
@@ -444,7 +444,7 @@ $('peek').onclick=function(){
 };
 $('shuf').onclick=restart;
 arts.push(art(0));
-[].forEach.call(document.querySelectorAll('.credit'),function(e){e.textContent='made by wyllne'});
+[].forEach.call(document.querySelectorAll('.credit'),function(e){e.textContent='made by wylleine'});
 start(0);
 </script>
 </body>
